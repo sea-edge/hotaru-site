@@ -5,11 +5,11 @@ lang: ja
 
 # Hotaru プライバシーポリシー
 
-最終更新日：2026年11月20日
+最終更新日：2026年12月2日
 
 [English](#hotaru-privacy-policy)
 
-Hotaru（以下「本アプリ」）は、sea-edge（以下「開発者」）が提供する、端末の中で AI を動かすアプリです。本アプリでどのような情報が端末の外に送られるかを説明します。
+Hotaru（以下「本アプリ」）は、sea-edge（以下「開発者」）が提供する、端末の中で AI を動かすアプリです。このページでは、Google Play 版 0.1.3 の動作を含め、本アプリでどのような情報が端末の外に送られるかを説明します。
 
 ## 1. 基本方針
 
@@ -44,21 +44,21 @@ Hugging Face または Civitai で検索すると、検索語や指定したモ�
 
 ### 2.4 不適切な出力を報告するとき
 
-報告を確定すると、報告 ID、対象の種類、理由、任意のコメント、モデル ID、アプリのバージョンと、次の対象内容を開発者へ送ります。
+報告を確定すると、報告 ID、対象の種類、理由、任意のコメント、モデル ID、アプリのバージョンと、次の対象内容を HTTPS で開発者へ送ります。
 
 - チャットの回答は、その回答の本文。
 - 生成画像は、画像の生成に使ったプロンプト、seed（生成時の乱数の値）、モデル名。
 - 合成音声は、読み上げ用の入力文、声の種類、モデル名。
 
-画像ファイルや音声ファイルは添付しません。報告対象のテキストやコメントに個人情報が含まれる場合は、その情報も送られます。端末には報告と送信状態が保存されます。オフラインなどで配信が保留になった報告は、接続の回復後に再送されることがあります。
+画像ファイルや音声ファイルは添付しません。報告対象のテキストやコメントに個人情報が含まれる場合は、その情報も送られます。端末には報告と送信状態が保存されます。オフラインなどで送信待ちになった報告は、接続が回復すると自動で再送を試みます。受付済みか確認できない場合は自動再送を止め、報告一覧から再試行できます。
 
-設定に報告一覧がある版では、端末の控えを個別または一括で削除できます。この版は作成から 30 日を過ぎた控えを、次の起動、一覧表示、配信処理などの際に消去します。受信確認が取れない報告は一覧から再試行できます。端末の控えを削除しても、開発者が受信した報告は別に保管されます。
+0.1.3 では、設定の「端末内の通報」から端末の控えを個別または一括で削除できます。作成から 30 日を過ぎた控えは、次の起動、一覧表示、配信処理などの際に消去します。開発者が受信した報告の削除は、6 章の窓口で受け付けます。
 
-報告は、開発者が管理する Google スプレッドシートに（Google Apps Script を通して）保存し、不適切な出力を減らすためのフィルターの改善にだけ使います。受け取ってから 1 年後に削除します。
+報告は、開発者が管理する Google スプレッドシートに（Google Apps Script を通して）保存し、不適切な出力を減らすためのフィルターの改善にだけ使います。報告の保持期間は受信から 365 日です。
 
 ### 2.5 マイク・読み上げ・通知
 
-音声入力を選んだときは、マイクの許可を求めます。音声は Android の端末内音声認識または対応する端末内モデルで処理します。Hotaru の音声合成モデルを導入した場合は、端末内で音声を生成します。システム読み上げを選ぶと、読み上げる本文を Android で選択中の音声エンジンに渡します。オフライン音声を確認する版では、導入済みのオフライン音声を確認できないと読み上げを停止します。以前の版でエンジンが音声の情報を提供しない場合、そのエンジンによる本文の取り扱いや通信は提供元と端末の設定に従います。
+音声入力を選んだときは、マイクの許可を求めます。音声は Android の端末内音声認識または対応する端末内モデルで処理します。Hotaru の音声合成モデルを導入した場合は、端末内で音声を生成します。システム読み上げを選ぶと、読み上げる本文を Android で選択中の音声エンジンに渡します。0.1.3 では、導入済みのオフライン音声を確認できないと読み上げを停止します。以前の版でエンジンが音声の情報を提供しない場合、そのエンジンによる本文の取り扱いや通信は提供元と端末の設定に従います。
 
 通知の許可は、モデルのダウンロード、回答生成、画像生成の進行を Android に表示するために使います。ダウンロードの通知にはモデル名と進捗が表示されます。
 
@@ -90,9 +90,9 @@ kaihatsu.dev@gmail.com
 
 # Hotaru Privacy Policy
 
-Last updated: November 20, 2026
+Last updated: December 2, 2026
 
-Hotaru ("the app") is an app by sea-edge ("the developer") that runs AI on your device. This page explains what information leaves your device.
+Hotaru ("the app") is an app by sea-edge ("the developer") that runs AI on your device. This page explains what information leaves your device, including the behavior of version 0.1.3 on Google Play.
 
 ## 1. Our approach
 
@@ -127,21 +127,21 @@ When you search Hugging Face or Civitai, that service receives your search terms
 
 ### 2.4 When you report an output
 
-When you confirm a report, Hotaru sends the developer a report ID, output type, reason, optional comment, model ID, app version and the following information about the selected output.
+When you confirm a report, Hotaru sends the developer a report ID, output type, reason, optional comment, model ID, app version and the following information about the selected output over HTTPS.
 
 - For a chat answer, the text of that answer.
 - For a generated image, its prompt, seed (the random value used in generation) and model name.
 - For synthesized speech, the input text, voice and model name.
 
-Image and audio files are not attached. Any personal information in the reported text or your comment is included. A copy of the report and its delivery status are stored on your device. Pending reports may be retried when a connection becomes available.
+Image and audio files are not attached. Any personal information in the reported text or your comment is included. A copy of the report and its delivery status are stored on your device. The app automatically attempts to resend pending reports when a connection becomes available. If it cannot determine whether a report was received, it pauses automatic retries and lets you retry from the reports list.
 
-In versions with a reports list in Settings, you can delete individual local copies or clear the list. These versions remove copies more than 30 days old during activities such as startup, opening the list or processing delivery. You can retry an unconfirmed report from the list. Removing a local copy leaves the report already received by the developer in place.
+In version 0.1.3, you can delete individual local copies or clear the list from Local reports in Settings. The app removes copies more than 30 days old during activities such as startup, opening the list or processing delivery. To delete a report the developer has received, use the contact in section 6.
 
-Reports are stored in a Google Sheets spreadsheet managed by the developer (received through Google Apps Script), used only to improve content filtering, and deleted one year after they are received.
+Reports are stored in a Google Sheets spreadsheet managed by the developer (received through Google Apps Script), used only to improve content filtering, with a retention period of 365 days from receipt.
 
 ### 2.5 Microphone, read-aloud and notifications
 
-Hotaru requests microphone permission when you choose voice input. Android's on-device speech recognizer or a compatible local model processes the audio. Hotaru's downloadable speech synthesis model also runs on your device. When you choose system read-aloud, Hotaru passes the text to the speech engine selected in Android. Versions that verify offline voices stop when they cannot confirm an installed offline voice. In earlier versions, if the engine does not identify its available voices, its handling of the text and use of the network depend on the provider and your device settings.
+Hotaru requests microphone permission when you choose voice input. Android's on-device speech recognizer or a compatible local model processes the audio. Hotaru's downloadable speech synthesis model also runs on your device. When you choose system read-aloud, Hotaru passes the text to the speech engine selected in Android. Version 0.1.3 stops system read-aloud when it cannot verify an installed offline voice. In earlier versions, if the engine does not identify its available voices, its handling of the text and use of the network depend on the provider and your device settings.
 
 Hotaru uses notification permission to show model downloads, answer generation and image generation in progress. Download notifications show the model name and progress.
 
