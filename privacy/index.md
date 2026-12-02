@@ -21,7 +21,7 @@ Hotaru（以下「本アプリ」）は、sea-edge（以下「開発者」）が
 
 ### 2.1 Gemini Nano の対応状況を確認するとき・利用するとき
 
-Hotaru は初回案内やモデル画面などで Google の ML Kit を使い、Gemini Nano の利用可否を確認します。対応端末では Google のシステムサービス AICore を使って推論します。ML Kit は診断と利用状況の分析のため、次の情報を Google に送ります。
+Hotaru は初回案内やモデル画面などで Google の ML Kit を使い、Gemini Nano の利用可否を確認します。対応端末では Google のシステムサービス AICore を使って推論します。ML Kit は診断、利用状況の分析、API の改善や不正利用の検出のため、次の情報を Google に送ります。
 
 - 端末の情報（メーカー、機種、OS のバージョン、利用可能な機械学習アクセラレータ）
 - 本アプリの情報（パッケージ名、バージョン）
@@ -76,11 +76,13 @@ Hugging Face または Civitai で検索すると、検索語や指定したモ�
 
 本アプリは 13 歳未満の子どもを対象としていません。
 
+<span id="data-deletion"></span>
+
 ## 6. 削除の依頼・お問い合わせ
 
-開発者に送られた報告の削除や、このポリシーについてのお問い合わせは、次のメールアドレスまでご連絡ください。
+Hotaru の開発者 sea-edge が受信した報告の削除を依頼するには、[kaihatsu.dev@gmail.com](mailto:kaihatsu.dev@gmail.com) にご連絡ください。対象を特定できるよう、報告した日時と、分かる場合は報告 ID をお知らせください。照合した報告の本文、コメント、理由、付随する識別情報を受付記録から削除します。削除依頼がない報告の保持期間は受信から 365 日です。端末内の控えは、設定の「端末内の通報」から削除できます。このポリシーについてのお問い合わせも同じ窓口で受け付けます。
 
-kaihatsu.dev@gmail.com
+[Deletion instructions in English](#6-deletion-requests-and-contact)
 
 ## 7. 改定
 
@@ -104,7 +106,7 @@ Hotaru ("the app") is an app by sea-edge ("the developer") that runs AI on your 
 
 ### 2.1 Checking or using Gemini Nano
 
-Hotaru uses Google ML Kit to check whether Gemini Nano is available, including during onboarding and on the models screen. On supported devices, Google's AICore system service runs inference. ML Kit sends the following information to Google for diagnostics and usage analytics.
+Hotaru uses Google ML Kit to check whether Gemini Nano is available, including during onboarding and on the models screen. On supported devices, Google's AICore system service runs inference. ML Kit sends the following information to Google for diagnostics, usage analytics, API improvement and abuse detection.
 
 - Device information (manufacturer, model, OS version and available machine learning accelerators)
 - App information (package name, version)
@@ -137,7 +139,7 @@ Image and audio files are not attached. Any personal information in the reported
 
 In version 0.1.3, you can delete individual local copies or clear the list from Local reports in Settings. The app removes copies more than 30 days old during activities such as startup, opening the list or processing delivery. To delete a report the developer has received, use the contact in section 6.
 
-Reports are stored in a Google Sheets spreadsheet managed by the developer (received through Google Apps Script), used only to improve content filtering, with a retention period of 365 days from receipt.
+The developer receives reports through Google Apps Script and stores them in a Google Sheets spreadsheet to improve content filtering. The retention period is 365 days from receipt.
 
 ### 2.5 Microphone, read-aloud and notifications
 
@@ -161,9 +163,7 @@ The app is not directed at children under 13.
 
 ## 6. Deletion requests and contact
 
-To request deletion of a report you sent, or for questions about this policy, contact:
-
-kaihatsu.dev@gmail.com
+To ask sea-edge, the developer of Hotaru, to delete a report it received, email [kaihatsu.dev@gmail.com](mailto:kaihatsu.dev@gmail.com). Include the approximate time you submitted the report and its report ID if you know it. After verifying which report you mean, the developer deletes its content, comment, reason and associated identifiers from the records. Reports are otherwise retained for 365 days from receipt. To remove a local copy, open Local reports in Settings. You can also use this email address for questions about this policy.
 
 ## 7. Changes
 
