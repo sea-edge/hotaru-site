@@ -82,7 +82,7 @@ Hugging Face または Civitai で検索すると、検索語や指定したモ�
 
 Hotaru の開発者 sea-edge が受信した報告の削除を依頼するには、[kaihatsu.dev@gmail.com](mailto:kaihatsu.dev@gmail.com) にご連絡ください。対象を特定できるよう、報告した日時と、分かる場合は報告 ID をお知らせください。照合した報告の本文、コメント、理由、付随する識別情報を受付記録から削除します。削除依頼がない報告の保持期間は受信から 365 日です。端末内の控えは、設定の「端末内の通報」から削除できます。このポリシーについてのお問い合わせも同じ窓口で受け付けます。
 
-[Deletion instructions in English](#6-deletion-requests-and-contact)
+[Deletion instructions in English](#data-deletion-en)
 
 ## 7. 改定
 
@@ -160,6 +160,8 @@ When you share an image, Hotaru passes it to the app you choose in the Android s
 ## 5. Children
 
 The app is not directed at children under 13.
+
+<span id="data-deletion-en"></span>
 
 ## 6. Deletion requests and contact
 
